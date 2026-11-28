@@ -8,6 +8,10 @@
 <p align="center">
   <img src="Untitled39_20261116044900.png" alt="me n my boyfie" width="400">
 </p>
-<div align="center"> me n my boyfie, <a href="https://github.com/WhiteLament">Rein<3</a>  
-</div>
 <br>
+<p align="center">
+  <img src="IMG_20261126_220819.png" alt="byrein" width="340">
+</p>
+<div align="center">
+  <a href="https://github.com/WhiteLament">drawn by rein</a>
+</div>
