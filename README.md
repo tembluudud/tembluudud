@@ -12,6 +12,6 @@
 <p align="center">
   <img src="IMG_20261126_220819.png" alt="byrein" width="340">
 </p>
-<div align="center">
-  <a href="https://github.com/WhiteLament">drawn by rein</a>
+<div align="center"> FOLLOW MY
+  <a href="https://github.com/WhiteLament">BF</a>
 </div>
