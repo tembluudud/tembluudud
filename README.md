@@ -1,3 +1,6 @@
+<div align="center">
+  <img width="514" height="104" alt="image" src="https://github.com/user-attachments/assets/c82bc1e5-5054-4b38-9853-42510ca1cd4b" />
+</div>
 <div align="center"> Ran / Choki  .  Basic DNI Criteria, -15 IWC  .  mostly afk, w2i preffered  
 </div>
 <br>
